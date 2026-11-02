@@ -35,7 +35,7 @@ return {
 		"WhoIsSethDaniel/mason-tool-installer.nvim",
 		opts = {
 			ensure_installed = {
-				"stylua", "black", "pylint", "fourmolu", "google-java-format",
+				"stylua", "black", "pylint", "google-java-format",
 				"prettier", "eslint_d", "clang-format",
 			},
 		},
